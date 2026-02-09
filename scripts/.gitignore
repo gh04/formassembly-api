@@ -1,0 +1,6 @@
+# Secrets — never commit these
+.env
+token.json
+
+# Script output files
+output/
